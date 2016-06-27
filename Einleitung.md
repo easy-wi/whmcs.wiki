@@ -1,10 +1,10 @@
-1. Einleitung
+### 1. Einleitung
 Das Easy-Wi Paket besteht aus mehreren WHMCS Komponenten:
-  • Hooks
-  • Addon
-  • Server Provisioning
-  • Leihserver Seite
-  • Protectioncheck Seite
+* Hooks
+* Addon
+* Server Provisioning
+* Leihserver Seite
+* Protectioncheck Seite
 
 Um die Verwaltung der einzelnen Komponenten zu vereinfachen, erfolgt sie an nur einer Stelle und zwar über die WHMCS Addon Verwaltung.
 
